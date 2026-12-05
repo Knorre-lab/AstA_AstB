@@ -1,0 +1,67 @@
+﻿date_exp,strain_prot_phenotype,strain_prot_number,grow_coditions_prot,od_prot,strain_aux_phenotype,strain_aux_number,grow_conditions_aux,od_aux,death_prep,media_death_prep,time_prep_h,perc_dead,cells_added,drug,time_expos,concentration,units,CFU_600,CFU_perc
+15.10.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,0,0,mcg/ml,23.5,100
+15.10.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,7,mcg/ml,0,0
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,7,mcg/ml,0.0625,0.265957447
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,7,mcg/ml,52,221.2765957
+15.10.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,5,mcg/ml,0,0
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,5,mcg/ml,0.25,1.063829787
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,5,mcg/ml,44,187.2340426
+15.10.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,0,0,mcg/ml,15.5,100
+15.10.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,7,mcg/ml,0.0625,0.403225806
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,7,mcg/ml,0.0625,0.403225806
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,7,mcg/ml,35,225.8064516
+15.10.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,5,mcg/ml,0.125,0.806451613
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,5,mcg/ml,0.375,2.419354839
+15.10.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,5,mcg/ml,33,212.9032258
+24.09.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,0,0,mcg/ml,17.25,100
+24.09.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,7,mcg/ml,0,0
+24.09.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,7,mcg/ml,0.4375,2.536231884
+24.09.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,7,mcg/ml,26,150.7246377
+23.09.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,0,0,mcg/ml,25,100
+23.09.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,7,mcg/ml,0,0
+23.09.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,7,mcg/ml,0.03125,0.125
+23.09.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,7,mcg/ml,35,140
+22.09.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,0,0,mcg/ml,13.75,100
+22.09.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,7,mcg/ml,0.125,0.909090909
+22.09.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,7,mcg/ml,0.9375,6.818181818
+22.09.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,7,mcg/ml,11.8125,85.90909091
+16.12.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,0,0,mcg/ml,23.75,100
+16.12.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,5,mcg/ml,0.6875,2.894736842
+16.12.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,5,mcg/ml,1.5,6.315789474
+16.12.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,5,mcg/ml,24.8125,104.4736842
+16.12.2021,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AmB,3,7,mcg/ml,0.75,3.157894737
+16.12.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AmB,3,7,mcg/ml,0.9375,3.947368421
+16.12.2021,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AmB,3,7,mcg/ml,16.125,67.89473684
+20.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,84,100
+20.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,83.5,100
+20.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,76.5,100
+20.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,10,mcg/ml,2,2.380952381
+20.02.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstA,3,10,mcg/ml,16,19.16167665
+20.02.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstA,3,10,mcg/ml,20.5,26.79738562
+27.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,43.5,100
+27.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,41,100
+27.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,42,100
+27.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,10,mcg/ml,14.5,33.33333333
+27.02.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstA,3,10,mcg/ml,37,90.24390244
+27.02.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstA,3,10,mcg/ml,24.5,58.33333333
+27.02.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstB,3,10,mcg/ml,10.5,24.13793103
+27.02.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstB,3,10,mcg/ml,44,107.3170732
+27.02.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstB,3,10,mcg/ml,26,61.9047619
+20.05.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,39,100
+20.05.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,40,100
+20.05.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,30.5,100
+20.05.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,10,mcg/ml,0.3,0.769230769
+20.05.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstA,3,10,mcg/ml,4.85,12.125
+20.05.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstA,3,10,mcg/ml,1.1,3.606557377
+20.05.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstB,3,10,mcg/ml,1.5,3.846153846
+20.05.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstB,3,10,mcg/ml,13.1,32.75
+20.05.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstB,3,10,mcg/ml,1.65,5.409836066
+11.06.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,39.5,100
+11.06.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,41,100
+11.06.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,0,mcg/ml,55.5,100
+11.06.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstA,3,10,mcg/ml,0.7,1.772151899
+11.06.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstA,3,10,mcg/ml,5.1,12.43902439
+11.06.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstA,3,10,mcg/ml,3.8,6.846846847
+11.06.2026,HIS,1161,YNB+ plate,0.2,no cells,NA,NA,NA,NA,NA,NA,NA,__no cells,AstB,3,10,mcg/ml,0.45,1.139240506
+11.06.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,no,NA,NA,0,_live,AstB,3,10,mcg/ml,6.95,16.95121951
+11.06.2026,HIS,1161,YNB+ plate,0.2,W303,1079,YNB+ plate,1.8,55 degrees,YNB -his,0.5,100,dead,AstB,3,10,mcg/ml,1.45,2.612612613
